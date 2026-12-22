@@ -11,7 +11,7 @@
 [![Postgres](https://img.shields.io/badge/PostgreSQL-Drizzle_ORM-4169E1?style=flat-square&logo=postgresql&logoColor=white)](apps/api/src/database/schema/index.ts)
 [![License: MIT](https://img.shields.io/badge/License-MIT-B6F23A?style=flat-square)](LICENSE)
 
-[**Architecture**](ARCHITECTURE.md) · [**3D Workflow**](#-3d-layered-architecture--delivery-workflow) · [**UI Showcase**](#-live-broadcast-ui-showcase) · [**Feature Status**](#-feature-status-problem-statement-coverage) · [**API Contract**](#-api--websocket-contract) · [**Benchmarks**](#-verified-benchmarks--tests) · [**Quick Start**](#-quick-start--test-logins) · [**AI Log**](#-ai-usage-log)
+[**Architecture**](ARCHITECTURE.md) · [**Walkthrough Video**](#-3d-layered-architecture--delivery-workflow) · [**UI Showcase**](#-live-broadcast-ui-showcase) · [**Feature Status**](#-feature-status-problem-statement-coverage) · [**API Contract**](#-api--websocket-contract) · [**Benchmarks**](#-verified-benchmarks--tests) · [**Quick Start**](#-quick-start--test-logins) · [**AI Log**](#-ai-usage-log)
 
 </div>
 
@@ -33,9 +33,12 @@
 
 Every ball in the live `demo` match (every `2.5s`, cycling infinitely) and `practice` match flows through **5 strict architectural layers**—persisting to Postgres **before** broadcasting to any connected fan, while AI enrichment runs asynchronously so LLM latency never stalls the scoreboard.
 
-> **Interactive Cursor-Controlled 3D View (`/architecture`)**: GitHub README blocks interactive JavaScript for security, so the live app includes a dedicated lazy-loaded **`/architecture`** route where you can **drag with your cursor to orbit in 3D, scroll to zoom, pull the Z-depth slider apart, click any layer slab to inspect real source modules, and step-trace the Persist-Before-Broadcast ball pipeline**.
+> **3D Architecture Walkthrough Video & Interactive Explorer (`/architecture`)**: Watch the [**38s 3D System Workflow Video (`docs/media/architecture-workflow.mp4`, 720p HD)**](docs/media/architecture-workflow.mp4) illustrating all 5 architectural layers, ACID locking, 50-client fan-out, and zero-gap replay — or open the live app's lazy-loaded **`/architecture`** route to **drag and orbit the 3D cascade with your cursor, zoom, adjust layer Z-depth, and trace Steps 1–6**.
 
-![Interactive 3D Architecture & Ball Pipeline Explorer](docs/screenshots/architecture-3d.png)
+| 3D Architecture Walkthrough Film (Click Poster to Play MP4) | Interactive 3D Browser Explorer (`/architecture`) |
+|---|---|
+| [![Watch 3D Architecture Walkthrough Video](docs/media/architecture-workflow-poster.jpg)](docs/media/architecture-workflow.mp4) | ![Interactive 3D Architecture & Ball Pipeline Explorer](docs/screenshots/architecture-3d.png) |
+| [**▶ Watch Full 38s HD Video (`architecture-workflow.mp4`)**](docs/media/architecture-workflow.mp4) | **Cursor Drag Orbit · Zoom · Depth Slider · Live Step Tracer** |
 
 ### Native GitHub System Topology
 
