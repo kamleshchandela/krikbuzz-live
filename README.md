@@ -33,12 +33,12 @@
 
 Every ball in the live `demo` match (every `2.5s`, cycling infinitely) and `practice` match flows through **5 strict architectural layers**—persisting to Postgres **before** broadcasting to any connected fan, while AI enrichment runs asynchronously so LLM latency never stalls the scoreboard.
 
-> **3D Architecture Walkthrough Video & Interactive Explorer (`/architecture`)**: Watch the [**38s 3D System Workflow Video (`docs/media/architecture-workflow.mp4`, 720p HD)**](docs/media/architecture-workflow.mp4) illustrating all 5 architectural layers, ACID locking, 50-client fan-out, and zero-gap replay — or open the live app's lazy-loaded **`/architecture`** route to **drag and orbit the 3D cascade with your cursor, zoom, adjust layer Z-depth, and trace Steps 1–6**.
+> **3D Architecture Walkthrough Video & Interactive Explorer (`/architecture`)**: Watch the [**38s 3D System Workflow Film**](docs/media/architecture-workflow.mp4) auto-playing below (`720p HD` MP4 with audio on click) — or open the live app's lazy-loaded **`/architecture`** route to **drag and orbit the 3D cascade with your cursor, zoom, adjust layer Z-depth, and trace Steps 1–6**.
 
-| 3D Architecture Walkthrough Film (Click Poster to Play MP4) | Interactive 3D Browser Explorer (`/architecture`) |
+| 3D Architecture Walkthrough (Auto-Playing Loop · Click for Full HD Audio) | Interactive 3D Browser Explorer (`/architecture`) |
 |---|---|
-| [![Watch 3D Architecture Walkthrough Video](docs/media/architecture-workflow-poster.jpg)](docs/media/architecture-workflow.mp4) | ![Interactive 3D Architecture & Ball Pipeline Explorer](docs/screenshots/architecture-3d.png) |
-| [**▶ Watch Full 38s HD Video (`architecture-workflow.mp4`)**](docs/media/architecture-workflow.mp4) | **Cursor Drag Orbit · Zoom · Depth Slider · Live Step Tracer** |
+| [![3D Architecture Walkthrough Video](docs/media/architecture-workflow.webp)](docs/media/architecture-workflow.mp4) | ![Interactive 3D Architecture & Ball Pipeline Explorer](docs/screenshots/architecture-3d.png) |
+| [**▶ Open Full 38s 720p HD Video with Audio (`architecture-workflow.mp4`)**](docs/media/architecture-workflow.mp4) | **Cursor Drag Orbit · Zoom · Depth Slider · Live Step Tracer** |
 
 ### Native GitHub System Topology
 
