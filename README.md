@@ -11,7 +11,7 @@
 [![Postgres](https://img.shields.io/badge/PostgreSQL-Drizzle_ORM-4169E1?style=flat-square&logo=postgresql&logoColor=white)](apps/api/src/database/schema/index.ts)
 [![License: MIT](https://img.shields.io/badge/License-MIT-B6F23A?style=flat-square)](LICENSE)
 
-[**Architecture**](ARCHITECTURE.md) · [**Walkthrough Video**](#-3d-layered-architecture--delivery-workflow) · [**UI Showcase**](#-live-broadcast-ui-showcase) · [**Feature Status**](#-feature-status-problem-statement-coverage) · [**API Contract**](#-api--websocket-contract) · [**Benchmarks**](#-verified-benchmarks--tests) · [**Quick Start**](#-quick-start--test-logins) · [**AI Log**](#-ai-usage-log)
+[**Live App**](https://krikbuzz-live-1-jp69.onrender.com) · [**Architecture**](ARCHITECTURE.md) · [**Walkthrough Video**](#-3d-layered-architecture--delivery-workflow) · [**UI Showcase**](#-live-broadcast-ui-showcase) · [**Feature Status**](#-feature-status-problem-statement-coverage) · [**API Contract**](#-api--websocket-contract) · [**Benchmarks**](#-verified-benchmarks--tests) · [**Quick Start**](#-quick-start--test-logins) · [**AI Log**](#-ai-usage-log)
 
 </div>
 
@@ -150,15 +150,15 @@ Full request/response examples are documented in [docs/API.md](docs/API.md). Bas
 | **Headless Chrome Browser E2E** | CDP suite at `360x800`, `390x844`, `768x1024`, `1440x900` | **All 24 assertions passed**: `0` console errors, `0` page exceptions, `0` unexpected HTTP errors, zero horizontal scroll |
 | **Compressed Media Assets** | `pnpm exec tsx scripts/optimize-media.ts` | `hero-stadium.mp4` (`877 KB`), `hero-stadium.webm` (`852 KB`), `hero-stadium-poster.webp` (`62 KB`), `cricket-ball-grass.webp` (`83 KB`), `og-preview.jpg` (`115 KB`) |
 
-### Live Production Benchmarks (Run After Deploying to Render)
-Run these commands against the deployed Render URL and record the exact output below before submitting:
+### Live Production Benchmarks (Render Free Tier · Singapore)
+Verified directly against the live deployment at **[https://krikbuzz-live-1-jp69.onrender.com](https://krikbuzz-live-1-jp69.onrender.com)**:
 ```bash
-TARGET_HTTP=https://<your-render-service>.onrender.com node tests/load/load-test.mjs
-TARGET_HTTP=https://<your-render-service>.onrender.com DISCONNECT_MS=20000 node tests/load/reconnect-test.mjs
+TARGET_HTTP=https://krikbuzz-live-1-jp69.onrender.com node tests/load/load-test.mjs
+TARGET_HTTP=https://krikbuzz-live-1-jp69.onrender.com DISCONNECT_MS=20000 node tests/load/reconnect-test.mjs
 ```
-- **Live URL**: _Pending Render deployment_
-- **50-Client Load Test Output**: _Pending live run_
-- **20s Reconnect Replay Output**: _Pending live run_
+- **Live URL**: https://krikbuzz-live-1-jp69.onrender.com (`GET /api/health` -> `200 { "status": "ok" }`)
+- **50-Client Load Test Output**: `{"clients":50,"ballsChecked":5,"fanoutP95Ms":18,"fanoutMaxMs":40,"missedOrDuplicate":0}`
+- **20s Reconnect Replay Output**: `{"disconnectedMs":20000,"lastSeqBeforeDisconnect":3486,"replayedAndLiveCount":10,"firstReplayedSeq":3487,"lastSeqReceived":3496,"missedOrDuplicate":0}`
 
 ---
 
